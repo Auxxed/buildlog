@@ -1,0 +1,134 @@
+{
+  "%1 isn't valid JSON, so the defaults are in use.": "%1 er ikke gyldig JSON, så standardindstillingerne bruges.",
+  "%1 on %2": "%1 på %2",
+  "%1 – %2": "%1 – %2",
+  "%Ln changed": {
+    "one": "%Ln ændret",
+    "other": "%Ln ændret"
+  },
+  "%Ln commits": {
+    "one": "%Ln commit",
+    "other": "%Ln commits"
+  },
+  "%Ln fewer than the week before": {
+    "one": "%Ln færre end ugen før",
+    "other": "%Ln færre end ugen før"
+  },
+  "%Ln in worktrees": {
+    "one": "%Ln i worktrees",
+    "other": "%Ln i worktrees"
+  },
+  "%Ln more than the week before": {
+    "one": "%Ln flere end ugen før",
+    "other": "%Ln flere end ugen før"
+  },
+  "%Ln not merged": {
+    "one": "%Ln ikke flettet",
+    "other": "%Ln ikke flettet"
+  },
+  "%Ln not pushed": {
+    "one": "%Ln ikke pushet",
+    "other": "%Ln ikke pushet"
+  },
+  "%Ln of %1 repos have something not committed, pushed or merged.": {
+    "one": "%Ln af %1 repos har noget, der ikke er committet, pushet eller flettet.",
+    "other": "%Ln af %1 repos har noget, der ikke er committet, pushet eller flettet."
+  },
+  "%Ln repos read at %1": {
+    "one": "%Ln repo læst kl. %1",
+    "other": "%Ln repos læst kl. %1"
+  },
+  "%Ln stashed": {
+    "one": "%Ln i stash",
+    "other": "%Ln i stash"
+  },
+  "%Ln unmerged branches": {
+    "one": "%Ln ikke-flettet gren",
+    "other": "%Ln ikke-flettede grene"
+  },
+  "%Ln weeks ago": {
+    "one": "for %Ln uge siden",
+    "other": "for %Ln uger siden"
+  },
+  "added": "tilføjet",
+  "and %Ln more": {
+    "one": "og %Ln mere",
+    "other": "og %Ln mere"
+  },
+  "as many as the week before": "lige så mange som ugen før",
+  "Back to this week": "Tilbage til denne uge",
+  "Branches not merged": "Grene, der ikke er flettet",
+  "Build Log looks two folders deep in %1. List other folders under \"roots\" in %2.": "Build Log kigger to mapper ned i %1. Angiv andre mapper under \"roots\" i %2.",
+  "Build Log needs git": "Build Log kræver git",
+  "changed": "ændret",
+  "commits": {
+    "one": "commit",
+    "other": "commits"
+  },
+  "conflict": "konflikt",
+  "Couldn't open a terminal: xdg-terminal-exec isn't installed.": "Kunne ikke åbne en terminal: xdg-terminal-exec er ikke installeret.",
+  "Couldn't open the web page.": "Kunne ikke åbne websiden.",
+  "deleted": "slettet",
+  "Earlier or later week": "Tidligere eller senere uge",
+  "Every change in your %Ln repos is committed, pushed and merged.": {
+    "one": "Alle ændringer i dit %Ln repo er committet, pushet og flettet.",
+    "other": "Alle ændringer i dine %Ln repos er committet, pushet og flettet."
+  },
+  "Install it with omarchy-pkg-add git, then press R.": "Installer det med omarchy-pkg-add git, og tryk så på R.",
+  "Last week": "Sidste uge",
+  "lines added and removed": "linjer tilføjet og fjernet",
+  "Loose ends": "Løse ender",
+  "MMM d": "d. MMM",
+  "new": "ny",
+  "No git repos found": "Ingen git-repos fundet",
+  "no remote": "intet remote",
+  "No remote, so none of this is backed up. Its %Ln commits exist only on this machine.": {
+    "one": "Intet remote, så intet af dette er sikkerhedskopieret. Dets %Ln commit findes kun på denne maskine.",
+    "other": "Intet remote, så intet af dette er sikkerhedskopieret. Dets %Ln commits findes kun på denne maskine."
+  },
+  "None of the folders it looks in exist. List yours under \"roots\" in %1.": "Ingen af de mapper, den kigger i, findes. Angiv dine under \"roots\" i %1.",
+  "Not committed": "Ikke committet",
+  "not pushed": "ikke pushet",
+  "Not pushed": "Ikke pushet",
+  "nothing committed": "intet committet",
+  "Nothing committed that week": "Intet committet den uge",
+  "Nothing committed yet this week": "Intet committet endnu i denne uge",
+  "Nothing is committed yet. Every file here exists only in this folder.": "Intet er committet endnu. Alle filer her findes kun i denne mappe.",
+  "Nothing left hanging": "Intet hænger i luften",
+  "on %Ln days": {
+    "one": "på %Ln dag",
+    "other": "på %Ln dage"
+  },
+  "Open a terminal in the project": "Åbn en terminal i projektet",
+  "Open in terminal": "Åbn i terminal",
+  "Open the project's web page": "Åbn projektets webside",
+  "Open web page": "Åbn webside",
+  "Other worktrees with changes": "Andre worktrees med ændringer",
+  "Pick a project": "Vælg et projekt",
+  "Press ? for shortcuts": "Tryk på ? for genveje",
+  "projects": {
+    "one": "projekt",
+    "other": "projekter"
+  },
+  "pushed": "pushet",
+  "Quit": "Afslut",
+  "Read every repo again": "Læs alle repos igen",
+  "Reading your repos…": "Læser dine repos…",
+  "renamed": "omdøbt",
+  "Scanning…": "Læser…",
+  "Scroll the details": "Rul i detaljerne",
+  "shipped %1": "udgivet %1",
+  "Show or hide the shortcuts": "Vis eller skjul genvejene",
+  "Stashed": "I stash",
+  "Switch between the week and the loose ends": "Skift mellem ugen og de løse ender",
+  "The week before had %Ln commits. Press Left to look back.": {
+    "one": "Ugen før havde %Ln commit. Tryk på Venstre for at se tilbage.",
+    "other": "Ugen før havde %Ln commits. Tryk på Venstre for at se tilbage."
+  },
+  "This week": "Denne uge",
+  "versions shipped": {
+    "one": "version udgivet",
+    "other": "versioner udgivet"
+  },
+  "Week": "Uge"
+}

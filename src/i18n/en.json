@@ -1,0 +1,134 @@
+{
+  "%1 isn't valid JSON, so the defaults are in use.": "%1 isn't valid JSON, so the defaults are in use.",
+  "%1 on %2": "%1 on %2",
+  "%1 – %2": "%1 – %2",
+  "%Ln changed": {
+    "one": "%Ln changed",
+    "other": "%Ln changed"
+  },
+  "%Ln commits": {
+    "one": "%Ln commit",
+    "other": "%Ln commits"
+  },
+  "%Ln fewer than the week before": {
+    "one": "%Ln fewer than the week before",
+    "other": "%Ln fewer than the week before"
+  },
+  "%Ln in worktrees": {
+    "one": "%Ln in worktrees",
+    "other": "%Ln in worktrees"
+  },
+  "%Ln more than the week before": {
+    "one": "%Ln more than the week before",
+    "other": "%Ln more than the week before"
+  },
+  "%Ln not merged": {
+    "one": "%Ln not merged",
+    "other": "%Ln not merged"
+  },
+  "%Ln not pushed": {
+    "one": "%Ln not pushed",
+    "other": "%Ln not pushed"
+  },
+  "%Ln of %1 repos have something not committed, pushed or merged.": {
+    "one": "%Ln of %1 repos has something not committed, pushed or merged.",
+    "other": "%Ln of %1 repos have something not committed, pushed or merged."
+  },
+  "%Ln repos read at %1": {
+    "one": "%Ln repo read at %1",
+    "other": "%Ln repos read at %1"
+  },
+  "%Ln stashed": {
+    "one": "%Ln stashed",
+    "other": "%Ln stashed"
+  },
+  "%Ln unmerged branches": {
+    "one": "%Ln unmerged branch",
+    "other": "%Ln unmerged branches"
+  },
+  "%Ln weeks ago": {
+    "one": "%Ln week ago",
+    "other": "%Ln weeks ago"
+  },
+  "added": "added",
+  "and %Ln more": {
+    "one": "and %Ln more",
+    "other": "and %Ln more"
+  },
+  "as many as the week before": "as many as the week before",
+  "Back to this week": "Back to this week",
+  "Branches not merged": "Branches not merged",
+  "Build Log looks two folders deep in %1. List other folders under \"roots\" in %2.": "Build Log looks two folders deep in %1. List other folders under \"roots\" in %2.",
+  "Build Log needs git": "Build Log needs git",
+  "changed": "changed",
+  "commits": {
+    "one": "commit",
+    "other": "commits"
+  },
+  "conflict": "conflict",
+  "Couldn't open a terminal: xdg-terminal-exec isn't installed.": "Couldn't open a terminal: xdg-terminal-exec isn't installed.",
+  "Couldn't open the web page.": "Couldn't open the web page.",
+  "deleted": "deleted",
+  "Earlier or later week": "Earlier or later week",
+  "Every change in your %Ln repos is committed, pushed and merged.": {
+    "one": "Every change in your %Ln repo is committed, pushed and merged.",
+    "other": "Every change in your %Ln repos is committed, pushed and merged."
+  },
+  "Install it with omarchy-pkg-add git, then press R.": "Install it with omarchy-pkg-add git, then press R.",
+  "Last week": "Last week",
+  "lines added and removed": "lines added and removed",
+  "Loose ends": "Loose ends",
+  "MMM d": "MMM d",
+  "new": "new",
+  "No git repos found": "No git repos found",
+  "no remote": "no remote",
+  "No remote, so none of this is backed up. Its %Ln commits exist only on this machine.": {
+    "one": "No remote, so none of this is backed up. Its %Ln commit exists only on this machine.",
+    "other": "No remote, so none of this is backed up. Its %Ln commits exist only on this machine."
+  },
+  "None of the folders it looks in exist. List yours under \"roots\" in %1.": "None of the folders it looks in exist. List yours under \"roots\" in %1.",
+  "Not committed": "Not committed",
+  "not pushed": "not pushed",
+  "Not pushed": "Not pushed",
+  "nothing committed": "nothing committed",
+  "Nothing committed that week": "Nothing committed that week",
+  "Nothing committed yet this week": "Nothing committed yet this week",
+  "Nothing is committed yet. Every file here exists only in this folder.": "Nothing is committed yet. Every file here exists only in this folder.",
+  "Nothing left hanging": "Nothing left hanging",
+  "on %Ln days": {
+    "one": "on %Ln day",
+    "other": "on %Ln days"
+  },
+  "Open a terminal in the project": "Open a terminal in the project",
+  "Open in terminal": "Open in terminal",
+  "Open the project's web page": "Open the project's web page",
+  "Open web page": "Open web page",
+  "Other worktrees with changes": "Other worktrees with changes",
+  "Pick a project": "Pick a project",
+  "Press ? for shortcuts": "Press ? for shortcuts",
+  "projects": {
+    "one": "project",
+    "other": "projects"
+  },
+  "pushed": "pushed",
+  "Quit": "Quit",
+  "Read every repo again": "Read every repo again",
+  "Reading your repos…": "Reading your repos…",
+  "renamed": "renamed",
+  "Scanning…": "Scanning…",
+  "Scroll the details": "Scroll the details",
+  "shipped %1": "shipped %1",
+  "Show or hide the shortcuts": "Show or hide the shortcuts",
+  "Stashed": "Stashed",
+  "Switch between the week and the loose ends": "Switch between the week and the loose ends",
+  "The week before had %Ln commits. Press Left to look back.": {
+    "one": "The week before had %Ln commit. Press Left to look back.",
+    "other": "The week before had %Ln commits. Press Left to look back."
+  },
+  "This week": "This week",
+  "versions shipped": {
+    "one": "version shipped",
+    "other": "versions shipped"
+  },
+  "Week": "Week"
+}

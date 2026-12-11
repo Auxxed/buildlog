@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Build Log</title>
+  <desc>A week's log seen from the front, in Tokyo Night colors: a dark card with a heading and seven blue bars, one per day, the last two still to come, and a lilac thread hanging loose from its corner, each piece with a hard shadow, on a transparent background.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#7dcfff"/>
+      <stop offset="1" stop-color="#7aa2f7"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(256 256) scale(1.2) translate(-256 -246)">
+    <!-- The card; one hard shadow, as Hype's slides. -->
+    <rect x="84" y="100" width="344" height="244" rx="18" fill="#0e0f17" transform="translate(0 8)"/>
+    <rect x="84" y="100" width="344" height="244" rx="18" fill="#1a1b26" stroke="#3b4261" stroke-width="3"/>
+    <rect x="116" y="130" width="132" height="16" rx="8" fill="#c0caf5"/>
+    <rect x="264" y="130" width="64" height="16" rx="8" fill="#565f89"/>
+    <!-- Seven days, Monday first, on a baseline. -->
+    <g fill="url(#bar)">
+      <rect x="118" y="236" width="28" height="70" rx="8"/>
+      <rect x="158" y="188" width="28" height="118" rx="8"/>
+      <rect x="198" y="216" width="28" height="90" rx="8"/>
+      <rect x="238" y="172" width="28" height="134" rx="8"/>
+      <rect x="278" y="248" width="28" height="58" rx="8"/>
+    </g>
+    <rect x="318" y="290" width="28" height="16" rx="8" fill="#3b4261"/>
+    <rect x="358" y="290" width="28" height="16" rx="8" fill="#3b4261"/>
+    <rect x="112" y="314" width="282" height="6" rx="3" fill="#3b4261"/>
+    <!-- The loose end: a thread curling out from under the card. -->
+    <path d="M372 344C372 372 400 370 404 392C408 414 386 420 390 436" fill="none" stroke="#0e0f17" stroke-width="16" stroke-linecap="round" transform="translate(0 6)"/>
+    <path d="M372 344C372 372 400 370 404 392C408 414 386 420 390 436" fill="none" stroke="#bb9af7" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="372" cy="344" r="14" fill="#bb9af7"/>
+  </g>
+</svg>

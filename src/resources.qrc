@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="WeekPage.qml">WeekPage.qml</file>
+        <file alias="LoosePage.qml">LoosePage.qml</file>
+        <file alias="LooseRow.qml">LooseRow.qml</file>
+        <file alias="RepoHeader.qml">RepoHeader.qml</file>
+        <file alias="ModeTab.qml">ModeTab.qml</file>
+        <file alias="StatTile.qml">StatTile.qml</file>
+        <file alias="DayBars.qml">DayBars.qml</file>
+        <file alias="buildlog.svg">../share/buildlog.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+    </qresource>
+</RCC>

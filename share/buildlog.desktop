@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Build Log
+Comment=What you built this week, and what's left uncommitted, unpushed or unmerged
+Comment[da]=Hvad du har bygget i denne uge, og hvad der ikke er committet, pushet eller flettet
+GenericName=Git activity
+Keywords=git;commits;repos;unpushed;week;recap;
+Exec=buildlog
+Icon=buildlog
+Terminal=false
+Categories=Development;
+StartupWMClass=buildlog
